@@ -16,7 +16,7 @@ export default function CeremonyDetails() {
       key: 'poruwa',
       title: 'Poruwa Ceremony',
       timeLabel: 'Ceremony Time',
-      timeValue: '10:11 AM',
+      timeValue: '10:00 AM',
       timeSub: 'Traditional Sri Lankan Ceremony',
       venueLabel: 'Venue',
       venueValue: 'VIP II HALL, HOTEL SARU BLUE SAPPHIRE',

@@ -140,9 +140,17 @@ export default function RSVPSection({ guestName }: { guestName?: string }) {
             </span>
           </h2>
           <p className="mx-auto mt-8 max-w-lg text-lg text-[#892040] leading-relaxed">
-            Please respond by 05.01.2027. <br />
-            <span className="font-bold text-[#b12952]">Madushan | Upeksha</span>
+            Please respond by 30.12.2026.
           </p>
+          <div className="mx-auto mt-4 flex max-w-lg flex-col items-center justify-center gap-2 text-base sm:flex-row sm:gap-6">
+            <a href="tel:+94766401933" className="text-[#892040] hover:underline">
+              <span className="font-bold text-[#b12952]">Upeksha</span> · 076 640 1933
+            </a>
+            <span className="hidden h-4 w-px bg-[#b12952]/30 sm:block" />
+            <a href="tel:+94711760179" className="text-[#892040] hover:underline">
+              <span className="font-bold text-[#b12952]">Madushan</span> · 071 176 0179
+            </a>
+          </div>
         </motion.div>
 
         {/* 3D Glassmorphic Form Container */}

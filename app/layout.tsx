@@ -21,13 +21,32 @@ const pinyonScript = Pinyon_Script({
   variable: '--font-script'
 })
 
+const SITE_URL = 'https://upeksha-madushan-wedding.vercel.app';
+const SITE_TITLE = 'Upeksha & Madushan Wedding';
+const SITE_DESCRIPTION =
+  'You are warmly invited to celebrate the wedding of Upeksha & Madushan on Wednesday, 20 January 2027 at Hotel Saru Blue Sapphire, Godakawela.';
+
 export const metadata: Metadata = {
-  title: 'UPEKSHA & MADUSHAN Wedding',
-  description: 'Join us as we celebrate the wedding of UPEKSHA and MADUSHAN on January 20, 2027.',
-  generator: 'v0.app',
+  metadataBase: new URL(SITE_URL),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
   icons: {
     icon: '/monogram-um-icon.png',
     apple: '/monogram-um-icon.png',
+  },
+  openGraph: {
+    type: 'website',
+    url: SITE_URL,
+    siteName: SITE_TITLE,
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'Upeksha & Madushan, 20 January 2027' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: ['/og-image.jpg'],
   },
 }
 
