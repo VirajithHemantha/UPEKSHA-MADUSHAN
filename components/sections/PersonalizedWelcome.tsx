@@ -38,14 +38,14 @@ export default function PersonalizedWelcome({ guestName }: PersonalizedWelcomePr
           animate={inView ? { opacity: 1, scale: 1 } : {}}
           transition={{ duration: 1, delay: 0.2 }}
         >
-          <p className="text-[#8c6a16] text-xs uppercase tracking-[0.4em] mb-4 font-semibold">
+          <p className="text-[#691931] text-xs uppercase tracking-[0.4em] mb-4 font-semibold">
             Special Welcome For
           </p>
-          <h2 className="font-serif text-4xl md:text-6xl text-[#6a4d0d] mb-6 italic drop-shadow-sm">
+          <h2 className="font-serif text-4xl md:text-6xl text-[#60172d] mb-6 italic drop-shadow-sm">
             {guestName}
           </h2>
           <div className="w-24 h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent mx-auto mb-8" />
-          <p className="max-w-xl mx-auto text-[#5f5146] text-sm md:text-base leading-relaxed font-light tracking-wide">
+          <p className="max-w-xl mx-auto text-[#6b1932] text-sm md:text-base leading-relaxed font-light tracking-wide">
             We are truly honored to have you with us as we celebrate the beginning of our new life together. Your presence makes our special day even more meaningful.
           </p>
         </motion.div>

@@ -22,17 +22,17 @@ const pinyonScript = Pinyon_Script({
 })
 
 export const metadata: Metadata = {
-  title: 'NIPUNI & RAVINDU Wedding',
-  description: 'Join us as we celebrate the wedding of NIPUNI and RAVINDU on July 31, 2026.',
+  title: 'UPEKSHA & MADUSHAN Wedding',
+  description: 'Join us as we celebrate the wedding of UPEKSHA and MADUSHAN on January 20, 2027.',
   generator: 'v0.app',
   icons: {
-    icon: '/Screenshot 2026-05-08 031308.png',
-    apple: '/Screenshot 2026-05-08 031308.png',
+    icon: '/monogram-um-icon.png',
+    apple: '/monogram-um-icon.png',
   },
 }
 
 export const viewport: Viewport = {
-  themeColor: '#D4AF37',
+  themeColor: '#5C0A1E',
   width: 'device-width',
   initialScale: 1,
   userScalable: true,

@@ -6,15 +6,15 @@
 /* Premium Sri Lankan Kandyan Wedding Theme */
 :root {
   /* Primary Colors - Pink & Green Theme */
-  --theme-gold: #d8b78c;
-  --theme-gold-light: #d9d1c6;
-  --theme-sage: #9eaa94;
-  --theme-sage-muted: #9c9f98;
-  --theme-ivory: #e8e8e6;
+  --theme-gold: #8A0A2A;        /* Blackberry Blush: crimson (primary) */
+  --theme-gold-light: #E6CFD6;  /* blush tint */
+  --theme-sage: #6E2140;        /* plum (secondary) */
+  --theme-sage-muted: #9B6A7B;
+  --theme-ivory: #EEEAE6;       /* ivory */
   --white: #FFFFFF;
-  --text-dark: #3a3b38;
-  --text-muted: #71736e;
-  --border-light: #d9d1c6;
+  --text-dark: #3A0A17;         /* deep wine */
+  --text-muted: #7A5560;
+  --border-light: #E6CFD6;
   
   /* Design System Mappings */
   --background: var(--theme-ivory);
@@ -31,7 +31,7 @@
   --muted-foreground: var(--theme-gold-light);
   --accent: var(--theme-gold-light);
   --accent-foreground: var(--text-dark);
-  --destructive: #EF5350;
+  --destructive: #b94669;
   --destructive-foreground: var(--white);
   --border: var(--border-light);
   --input: var(--white);
@@ -134,19 +134,19 @@
 
 @keyframes glow {
   0%, 100% {
-    box-shadow: 0 0 15px rgba(181, 197, 122, 0.4);
+    box-shadow: 0 0 15px rgba(185,70,105,0.4);
   }
   50% {
-    box-shadow: 0 0 30px rgba(181, 197, 122, 0.7);
+    box-shadow: 0 0 30px rgba(185,70,105,0.7);
   }
 }
 
 @keyframes glow-pink {
   0%, 100% {
-    box-shadow: 0 0 15px rgba(255, 190, 198, 0.3);
+    box-shadow: 0 0 15px rgba(234,211,218,0.3);
   }
   50% {
-    box-shadow: 0 0 30px rgba(255, 190, 198, 0.5);
+    box-shadow: 0 0 30px rgba(234,211,218,0.5);
   }
 }
 
